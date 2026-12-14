@@ -1,0 +1,11 @@
+name = "Sense Test"
+version = [0, 1, 0]
+
+[[Extension]]
+path = "C:/Users/xgoni/Code/toast-curves"
+
+[[Extension]]
+path = "C:/Users/xgoni/Code/toast-input"
+
+[[Extension]]
+path = "C:/Users/xgoni/Code/toast-sense"

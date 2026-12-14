@@ -1,0 +1,7 @@
+mode = "adaptive_trigger"
+duration_ms = 500
+trigger = "right"
+effect = "weapon"
+start = 2
+end = 5
+strength = 6

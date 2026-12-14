@@ -1,0 +1,4 @@
+mode = "standard"
+duration_ms = 300
+left = 0.5
+right = 0.25

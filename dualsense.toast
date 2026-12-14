@@ -1,0 +1,15 @@
+name = "Dualsense"
+author = "Xein"
+id = "com.xein.sense"
+namespace = "dualsense"
+version = [0, 1, 0]
+dependencies = ["https://github.com/nullptr-studios/toast-input"]
+
+[Metadata]
+color = "Blue"
+icon = "gamepad"
+description = "DualSense controller support for adaptive triggers and audio haptics"
+
+[Config]
+order = 0
+after_dependencies = true

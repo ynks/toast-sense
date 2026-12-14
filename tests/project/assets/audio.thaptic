@@ -1,0 +1,5 @@
+mode = "audio_haptic"
+duration_ms = 200
+waveform = "sine"
+frequency = 120.0
+amplitude = 0.8

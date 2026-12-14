@@ -1,0 +1,12 @@
+build/
+out/
+.xmake/
+
+include/
+
+.vs/
+.vscode/
+.idea/
+.cache/
+compile_commands.json
+*.user
